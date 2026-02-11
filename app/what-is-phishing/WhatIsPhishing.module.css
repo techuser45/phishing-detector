@@ -1,0 +1,86 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.header {
+    margin-bottom: 3rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.sectionTitle {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+}
+
+.textBlock {
+    margin-bottom: 2rem;
+}
+
+.textBlock h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+}
+
+.textBlock p {
+    line-height: 1.6;
+    color: #475569;
+}
+
+.checklist {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 2rem;
+    border-radius: 4px;
+}
+
+.checklist ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+}
+
+.checklist li {
+    margin-bottom: 1rem;
+    color: #475569;
+}
+
+.videoSection {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.videoWrapper {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 2rem auto;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+    background: #000;
+}
+
+.video {
+    width: 100%;
+    display: block;
+}
