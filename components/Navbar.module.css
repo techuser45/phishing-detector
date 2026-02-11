@@ -28,20 +28,7 @@
     flex-shrink: 0;
 }
 
-.iconWrapper {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    background: #eff6ff;
-    border-radius: 8px;
-    border: 1px solid #dbeafe;
-}
 
-.logoIcon {
-    color: var(--primary);
-}
 
 .navLinks {
     display: flex;

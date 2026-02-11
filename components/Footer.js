@@ -9,7 +9,6 @@ export default function Footer() {
         <div className={styles.content}>
           <div className={styles.brand}>
             <div className={styles.logo}>
-              <ShieldCheck size={24} />
               <span>Phishing Detector</span>
             </div>
           </div>

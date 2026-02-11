@@ -13,9 +13,6 @@ export default function Navbar() {
             <div className="container">
                 <div className={styles.navContainer}>
                     <Link href="/" className={styles.logo}>
-                        <div className={styles.iconWrapper}>
-                            <ShieldCheck className={styles.logoIcon} size={24} />
-                        </div>
                         <span>Phishing Detector</span>
                     </Link>
 
